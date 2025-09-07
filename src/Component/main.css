@@ -1,0 +1,33 @@
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding:10px;
+}
+.field-container{
+    display: flex;
+    padding: 10px;
+}
+.field-label{
+    width: 50%;
+}
+.field-input{
+     width: 50%;   
+}
+.field-submit{
+    display: flex;
+    justify-content: center;
+}
+.form-error{
+    color:red;
+}
+.theme-drop{
+    float:right;
+}
+@media screen and (max-width:600px){
+    .theme-drop{
+        display: none;
+    }
+}
